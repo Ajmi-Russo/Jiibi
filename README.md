@@ -120,5 +120,50 @@ Admin: statistiques système...
 * ⏳ UI (Figma) in progress
 
 ---
+
+## Commands For Teamates to Commit their work (follow steps)
+
+
+1. First time setup
+```
+git clone https://github.com/Ajmi-Russo/Jiibi.git
+cd Jiibi
+```
+
+2. Check current status
+```
+git status
+```
+
+3. Add your Java specific file (ONLY models folder)
+```
+ex: git add src/com/studentbudget/models/Admin.java
+```
+
+4. Commit your changes
+```
+git commit -m "your message here" (ex: git commit -m "updated Admin and Etudiant models")
+```
+
+5. Pull latest changes (IMPORTANT before push)
+```
+git pull origin main
+```
+
+6. Push your work
+```
+git push origin main
+```
+
+
+
+# ⚠️ IMPORTANT RULES
+
+* ❌ Never skip git pull
+* ❌ Don’t push without commit
+* ❌ Don’t edit outside: src/com/studentbudget/models
+
+* ✅ Always pull before push
+* ✅ Commit small changes
 ..
 >>>>>>> b06a37f (repo set by ajmi)
