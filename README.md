@@ -121,7 +121,7 @@ Admin: statistiques système...
 
 ---
 
-## Commands For Teamates to Commit their work (follow steps)
+## Commands For Teammates to Commit their work (follow steps)
 
 
 1. First time setup
