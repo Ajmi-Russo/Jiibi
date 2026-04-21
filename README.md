@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # JIIBI
 By Ajmi Med Aziz, Lina Taboubi, Yassine Cherif, Motaz Dellai &amp; Wissal Boularess
 =======
@@ -166,4 +166,4 @@ git push origin main
 * ✅ Always pull before push
 * ✅ Commit small changes
 ..
->>>>>>> b06a37f (repo set by ajmi)
+
