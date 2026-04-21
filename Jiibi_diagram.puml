@@ -1,0 +1,49 @@
+@startuml
+
+' ===== Classes =====
+class Utilisateur {
+  id : int
+  nom : String
+  email : String
+}
+
+class Etudiant {
+  budget : double
+}
+
+class Parent
+class Admin
+
+class Depense {
+  categorie : String
+  montant : double
+}
+
+class Emprunt {
+  montant : double
+  statut : String
+}
+
+class Points {
+  valeur : int
+}
+
+class Transaction {
+  id : int
+  montant : double
+  date : String
+}
+
+' ===== Inheritance =====
+Utilisateur <|-- Etudiant
+Utilisateur <|-- Parent
+Utilisateur <|-- Admin
+
+' ===== Associations =====
+Etudiant "1" -- "0..*" Depense : possède
+Etudiant "1" -- "0..*" Emprunt : fait
+Etudiant "1" -- "1" Points : gagne
+Etudiant "1" -- "0..*" Transaction : reçoit
+Parent "1" -- "0..*" Transaction : envoie
+
+@enduml

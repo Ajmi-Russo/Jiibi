@@ -6,7 +6,7 @@ By Ajmi Med Aziz, Lina Taboubi, Yassine Cherif, Motaz Dellai &amp; Wissal Boular
 
 ## 📌 Project Pitch
 
-A simple application that helps students manage their budget, track expenses, handle loans (emprunts), and receive money from parents.
+A simple application that helps manage their budget, track expenses, handle loans ( emprunts ), and receive money from parents.
 
 ---
 
@@ -18,7 +18,6 @@ Our solution provides:
 
 * Expense tracking 💸
 * Loan management 💳
-* Money transfer from parents 🔁
 * Points/reward system ⭐
 
 ---
@@ -85,9 +84,9 @@ java -cp out com.studentbudget.models.Main
 ```
 === Student Budget App — Sprint 1 ===
 Depense: Food - 20 DT
-Transaction: 30 DT le today
+Transaction: 30 DT today
 Budget actuel: 110 DT
-Points gagnés: 10
+Points gagnés: 10p
 Admin: statistiques système...
 ```
 
@@ -95,7 +94,7 @@ Admin: statistiques système...
 
 ## 🎨 Figma Prototype
 
-👉 (Put your Figma link here)
+
 
 ---
 
