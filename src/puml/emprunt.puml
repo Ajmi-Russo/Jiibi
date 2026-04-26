@@ -1,0 +1,20 @@
+@startuml
+actor Etudiant
+actor Parent
+participant System
+participant Emprunt
+database DB
+
+Etudiant -> System : demander emprunt
+System -> Parent : envoyer demande
+
+alt accepté
+    Parent -> System : accepter
+    System -> Emprunt : create()
+    System -> DB : saveEmprunt()
+    System --> Etudiant : accepté
+else refusé
+    Parent -> System : refuser
+    System --> Etudiant : refusé
+end
+@enduml

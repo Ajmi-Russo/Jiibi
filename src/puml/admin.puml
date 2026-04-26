@@ -1,0 +1,10 @@
+@startuml
+actor Admin
+participant System
+database DB
+
+Admin -> System : demander statistiques
+System -> DB : getStats()
+DB --> System : données
+System --> Admin : afficher statistiques
+@enduml

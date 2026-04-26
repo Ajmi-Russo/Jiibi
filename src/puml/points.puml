@@ -1,0 +1,12 @@
+@startuml
+actor Etudiant
+participant System
+participant Points
+database DB
+
+Etudiant -> System : effectuer action
+System -> Points : calculerPoints()
+Points --> System : valeur
+System -> DB : updatePoints()
+System --> Etudiant : afficher points
+@enduml

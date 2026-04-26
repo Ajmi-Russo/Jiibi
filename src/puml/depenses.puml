@@ -1,0 +1,13 @@
+@startuml
+actor Etudiant
+participant System
+participant Depense
+database DB
+
+Etudiant -> System : ajouter depense
+System -> Depense : create()
+System -> DB : saveDepense()
+System -> DB : updateBudget(-montant)
+DB --> System : OK
+System --> Etudiant : confirmation
+@enduml

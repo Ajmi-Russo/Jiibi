@@ -1,0 +1,10 @@
+@startuml
+actor Etudiant
+participant System
+database DB
+
+Etudiant -> System : consulter budget
+System -> DB : getBudget()
+DB --> System : montant
+System --> Etudiant : afficher budget
+@enduml

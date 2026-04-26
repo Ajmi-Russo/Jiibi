@@ -1,0 +1,11 @@
+@startuml
+actor Utilisateur
+participant System
+database DB
+
+Utilisateur -> System : saisir informations
+System -> System : valider données
+System -> DB : enregistrer utilisateur
+DB --> System : OK
+System --> Utilisateur : compte créé
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+actor Parent
+actor Etudiant
+participant System
+participant Transaction
+database DB
+
+Parent -> System : envoyer argent
+System -> Transaction : create()
+System -> DB : saveTransaction()
+System -> DB : updateBudget(+montant)
+System --> Etudiant : notification
+@enduml
