@@ -253,25 +253,56 @@ git status
 ---
 ## Folder Structure
 ```
-src/
- └── com/studentbudget/models/
-  |   ├── Main.java
-  |   ├── Utilisateur.java
-  |   ├── Etudiant.java
-  |   ├── Parent.java
-  |   ├── Admin.java
-  |   ├── Depense.java
-  |   ├── Emprunt.java
-  |   ├── Transaction.java
-  |   └── Points.java
-  └─ puml/
-      ├── Jiibi_diagram.puml
-      ├── admin.puml
-      ├── depenses.puml
-      ├── emprunt.puml
-      ├── points.puml
-      ├── transaction.puml
-      └── utilisateur.puml
+```markdown
+JIIBI/
+├── FIGMA_maquettes-captures/
+│   ├── JIIBI-FIGMA (1).jpg
+│   ├── JIIBI-FIGMA (2).jpg
+│   ├── JIIBI-FIGMA (3).jpg
+│   ├── JIIBI-FIGMA (4).jpg
+│   ├── JIIBI-FIGMA (5).jpg
+│   ├── JIIBI-FIGMA (6).jpg
+│   ├── JIIBI-FIGMA (7).jpg
+│   ├── JIIBI-FIGMA (8).jpg
+│   ├── JIIBI-FIGMA (9).jpg
+│   └── JIIBI-FIGMA (10).jpg
+├── PUML_generated/
+│   ├── diagram_CasUt/
+│   │   ├── diagram_cas_ut (1).jpg
+│   │   └── diagram_cas_ut (2).jpg
+│   ├── diagram_Cl/
+│   │   ├── diagram_cl (1).png
+│   │   ├── diagram_cl (2).png
+│   │   ├── diagram_cl (3).png
+│   │   ├── diagram_cl (4).png
+│   │   ├── diagram_cl (5).png
+│   │   ├── diagram_cl (6).png
+│   │   ├── diagram_cl (7).png
+│   │   └── diagram_cl (8).png
+│   └── Jiibi_diagram/
+│       └── Jiibi_diagram.svg
+├── src/
+│   ├── com/studentbudget/models/
+│   │   ├── Admin.java
+│   │   ├── Depense.java
+│   │   ├── Emprunt.java
+│   │   ├── Etudiant.java
+│   │   ├── Main.java
+│   │   ├── Parent.java
+│   │   ├── Points.java
+│   │   ├── Transaction.java
+│   │   └── Utilisateur.java
+│   └── puml/
+│       ├── admin.puml
+│       ├── depenses.puml
+│       ├── emprunt.puml
+│       ├── etudiant.puml
+│       ├── jiibi_diagram.puml
+│       ├── points.puml
+│       ├── transaction.puml
+│       └── utilisateur.puml
+└── README.md
+```
 ```
 ---
 
