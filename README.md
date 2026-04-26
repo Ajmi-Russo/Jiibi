@@ -32,7 +32,7 @@ Jiibi is a mobile application designed to help students manage their finances au
 | Name | Role | Worked On |
 |------|------|-----------|
 | Med Aziz Ajmi | Developer & Product Owner | Utilisateur, Parent & Admin |
-| Lina | Developer & Scrum Master | Etudiant |
+| Lina Taboubi | Developer & Scrum Master | Etudiant |
 | Motaz Dellai | Developer | Transaction & Points System |
 | Med Yassine Cherif | Developer | Emprunt System |
 | Wissal Boulares | Developer | Dépenses |
