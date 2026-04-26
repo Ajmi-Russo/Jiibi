@@ -251,6 +251,7 @@ git status
 5. Open a Pull Request.
 
 ---
+## Folder Structure
 ```
 src/
  └── com/studentbudget/models/
