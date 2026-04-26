@@ -251,7 +251,7 @@ git status
 5. Open a Pull Request.
 
 ---
-
+```
 src/
  └── com/studentbudget/models/
   |   ├── Main.java
@@ -271,7 +271,7 @@ src/
       ├── points.puml
       ├── transaction.puml
       └── utilisateur.puml
-
+```
 ---
 
 ## License
