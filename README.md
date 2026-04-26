@@ -239,7 +239,7 @@ cd jiibi
 
 # check status
 git status
-
+```
 ---
 
 ## Contributing
