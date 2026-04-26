@@ -252,7 +252,7 @@ git status
 
 ---
 ## Folder Structure
-```
+
 ```markdown
 JIIBI/
 ├── FIGMA_maquettes-captures/
@@ -303,7 +303,7 @@ JIIBI/
 │       └── utilisateur.puml
 └── README.md
 ```
-```
+
 ---
 
 ## License
