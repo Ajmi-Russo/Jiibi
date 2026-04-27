@@ -244,7 +244,7 @@ git status
 
 ## Contributing
 
-1. Fork the repository.
+1. Work the repository.
 2. Create a feature branch: `git checkout -b feature/my-feature`
 3. Commit your changes: `git commit -m "feat: add my feature"`
 4. Push to the branch: `git push origin feature/my-feature`
