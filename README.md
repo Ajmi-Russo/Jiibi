@@ -282,7 +282,7 @@ JIIBI/
 │   └── Jiibi_diagram/
 │       └── Jiibi_diagram.svg
 ├── src/
-│   ├── com/studentbudget/models/
+│   ├── studentbudget/java/
 │   │   ├── Admin.java
 │   │   ├── Depense.java
 │   │   ├── Emprunt.java
