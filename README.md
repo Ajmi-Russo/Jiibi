@@ -305,3 +305,17 @@ JIIBI/
 ```
 
 ---
+## Java Compiler :
+
+# 1. Compile
+
+```
+javac -d javaCompiler project/src/com/studentbudget/models/*.java
+```
+# 2. Execute
+
+```
+java -cp javaCompiler com.studentbudget.models.Main
+```
+
+---
