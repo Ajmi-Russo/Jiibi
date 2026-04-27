@@ -321,12 +321,12 @@ JIIBI/
 # 1. Compile
 
 ```
-javac -d javaCompiler project/src/com/studentbudget/models/*.java
+javac -d javaCompiler project/src/studentbudget/java_code/*.java
 ```
 # 2. Execute
 
 ```
-java -cp javaCompiler com.studentbudget.models.Main
+java -cp javaCompiler studentbudget.Main
 ```
 
 ---
